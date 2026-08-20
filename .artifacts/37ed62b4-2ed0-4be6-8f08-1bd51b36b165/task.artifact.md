@@ -1,0 +1,5 @@
+- [x] Create `Fruit` data model
+- [x] Update `MainViewModel` with fruit list and refresh logic
+- [x] Update `ProfileScreen` UI
+- [x] Fix `navegation.kt` inconsistencies
+- [x] Verify build and functionality
