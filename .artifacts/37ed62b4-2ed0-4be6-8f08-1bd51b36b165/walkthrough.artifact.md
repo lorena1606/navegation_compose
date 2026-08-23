@@ -25,7 +25,7 @@ I have implemented the fruit list with refresh functionality and resolved the bu
 
 ### Manual Verification
 1. Open the app.
-2. Navigate to the Profile screen (click "Ir a profile").
-3. You will see a list of fruits: Manzana, Plátano, Uva, Naranja, Pera.
-4. Each fruit shows its Name, Type, and Color in a Card.
-5. Click the "Refrescar Lista" button at the top to reload the list.
+2. Navigate to the Profile screen.
+3. **Observation**: The table will appear empty initially (only headers).
+4. Click the "Refrescar Lista" button.
+5. **Observation**: The list of fruits will appear in the table.

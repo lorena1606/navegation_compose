@@ -15,10 +15,6 @@ class MainViewModel: ViewModel() {
     
     val fruitList = mutableStateListOf<Fruit>()
 
-    init {
-        refreshFruits()
-    }
-
     fun refreshFruits() {
         fruitList.clear()
         fruitList.addAll(
